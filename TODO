@@ -17,3 +17,7 @@
 
 - (internal? maybe?) kernel benchmark per-pd utilisation doesn't
   seem to work on multikernel
+
+- ARM: set CnP bit to 0 to ensure TLB/etc aren't shared and we don't
+  need to cross-allocate ASIDs. This is already the default on most
+  platforms we use.
